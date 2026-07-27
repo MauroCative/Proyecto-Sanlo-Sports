@@ -1,0 +1,16 @@
+ * {
+     padding: 0;
+     margin: 0;
+ }
+
+ .imagenlogo {
+     max-width: 100px;
+     height: auto;
+ }
+
+ .container-imagenesportada img {
+     max-width: 300px;
+     height: auto;
+     border: 3px solid black;
+     align-items: center;
+ }
