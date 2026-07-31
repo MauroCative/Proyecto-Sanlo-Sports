@@ -81,3 +81,22 @@
      background-color: #f8f9fa;
 
  }
+
+
+ /* Scroll interno para tablas (resultados, tablas, estadisticas) */
+ .tabla-scroll {
+     max-height: 300px;
+     overflow-y: auto;
+ }
+
+ /* Layout sidebar para panel de administrador */
+ .admin-wrapper {
+     min-height: 100vh;
+ }
+
+ .sidebar-admin {
+     width: 250px;
+     min-width: 250px;
+     background-color: #f8f9fa;
+     border-right: 1px solid #dee2e6;
+ }
