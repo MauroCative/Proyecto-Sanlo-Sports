@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="icon" href="img/logosanlosports.ico">
+</head>
+
+<body>
+
+    <main>
+
+        <nav class="navbar navbar-expand-md bg-body-tertiary">
+            <div class="container-fluid">
+                <img src="img/logosanlosports.png" class="imagenlogo" alt="Imagen Logo SanLo Sports">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-center" id="navbarNavDropdown">
+                    <ul class="navbar-nav gap-5">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="programacion-publico.html">Programación</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="resultados-publico.html">Resultados</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="tablaposiciones-publico.html">Tablas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="estadisticas-publico.html">Estadisticas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="contacto-publico.html">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+                <button class="btn btn-primary ms-auto" data-bs-toggle="modal" data-bs-target="#modalLogin">
+                    Iniciar sesión
+                </button>
+            </div>
+        </nav>
+
+        <div class="modal fade" id="modalLogin">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Iniciar sesión</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label">Usuario</label>
+                                <input type="text" class="form-control" placeholder="Ingrese usuario">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Contraseña</label>
+                                <input type="password" class="form-control" placeholder="Ingrese contraseña">
+                            </div>
+                            <button class="btn btn-primary w-100">Ingresar</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="container mt-5 text-center">
+            <h1>Contacto</h1>
+        </section>
+
+        <div class="container mt-4 mb-5">
+
+            <div class="row g-4 align-items-start">
+
+                <!-- Columna izquierda: datos de contacto -->
+                <div class="col-md-6">
+
+                    <div class="d-flex mb-4">
+                        <i class="bi bi-geo-alt-fill fs-3 me-3"></i>
+                        <div>
+                            <p class="mb-1 fw-semibold">Centro Deportivo San Lorenzo</p>
+                            <p class="mb-0">Motavita, Boyacá</p>
+                            <p class="mb-0">Vereda Carbonera</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center mb-4">
+                        <i class="bi bi-telephone-fill fs-3 me-3"></i>
+                        <p class="mb-0">300 000 0000</p>
+                    </div>
+
+                    <div class="d-flex align-items-center mb-4">
+                        <i class="bi bi-envelope-fill fs-3 me-3"></i>
+                        <p class="mb-0">correo@sanlorenzo.com</p>
+                    </div>
+
+                    <p class="fw-semibold">Síguenos</p>
+                    <div class="d-flex gap-3 fs-3">
+                        <a href="#" class="text-dark"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-dark"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-dark"><i class="bi bi-whatsapp"></i></a>
+                        <a href="#" class="text-dark"><i class="bi bi-tiktok"></i></a>
+                    </div>
+
+                </div>
+
+                <!-- Columna derecha: imagen y mapa -->
+                <div class="col-md-6">
+
+                    <img src="img/canchageneral.png" class="w-100 mb-3" style="height: 220px; object-fit: cover;">
+
+                    <div class="ratio ratio-16x9">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!4v1785527580358!6m8!1m7!1s-_HXzHsoaq2Sx8TtoFkjLw!2m2!1d5.583307537212694!2d-73.37167064111176!3f75.41205081967716!4f-0.693322217872236!5f0.7820865974627469"
+                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <footer class="bg-dark text-white text-center py-3">
+            <p class="mb-0">Vive el fútbol, vive la pasión</p>
+            <p class="mb-0">© 2026 SanLoSports - Centro Deportivo San Lorenzo</p>
+        </footer>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

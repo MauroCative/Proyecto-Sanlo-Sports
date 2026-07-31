@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Resultado - Admin</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="icon" href="img/logosanlosports.ico">
+</head>
+
+<body>
+    <div class="d-flex admin-wrapper">
+        <!-- ===== SIDEBAR ===== -->
+        <aside class="sidebar-admin d-flex flex-column p-3">
+            <div class="d-flex align-items-center mb-4">
+                <img src="img/logosanlosports.png" class="imagenlogo me-2" alt="Logo San Lorenzo">
+                <span class="fw-semibold">Cub Deportivo<br>San Lorenzo</span>
+            </div>
+            <ul class="nav nav-pills flex-column gap-1">
+                <li class="nav-item">
+                    <a href="admin-dashboard.html" class="nav-link text-dark d-flex align-items-center gap-2">
+                        <i class="bi bi-grid-1x2-fill"></i> Dashboard
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="admin-torneos.html" class="nav-link text-dark d-flex align-items-center gap-2">
+                        <i class="bi bi-trophy"></i> Torneos
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="admin-equipos.html" class="nav-link text-dark d-flex align-items-center gap-2">
+                        <i class="bi bi-shield"></i> Equipos
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="admin-jugadores.html" class="nav-link text-dark d-flex align-items-center gap-2">
+                        <i class="bi bi-people"></i> Jugadores
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="admin-partidos.html" class="nav-link text-dark d-flex align-items-center gap-2">
+                        <i class="bi bi-controller"></i> Partidos
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="admin-estadisticas.html" class="nav-link text-dark d-flex align-items-center gap-2">
+                        <i class="bi bi-bar-chart"></i> Estadisticas
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="admin-registros.html" class="nav-link active d-flex align-items-center gap-2">
+                        <i class="bi bi-journal-text"></i> Registros
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="admin-notificaciones.html" class="nav-link text-dark d-flex align-items-center gap-2">
+                        <i class="bi bi-bell"></i> Notificaciones
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="admin-perfil.html" class="nav-link text-dark d-flex align-items-center gap-2">
+                        <i class="bi bi-person-circle"></i> Perfil
+                    </a>
+                </li>
+                <li class="nav-item mt-auto">
+                    <a href="index.html" class="nav-link text-dark d-flex align-items-center gap-2">
+                        <i class="bi bi-box-arrow-left"></i> Cerrar sesión
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- ===== CONTENIDO PRINCIPAL ===== -->
+        <main class="flex-grow-1 p-4">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3 class="mb-0">Registrar Resultado</h3>
+            </div>
+
+            <!-- Selección de Partido Pendiente -->
+            <div class="row g-3 mb-4 card p-3 bg-light border-0 shadow-sm ms-0 me-0">
+                <div class="col-md-5">
+                    <label class="form-label fw-semibold">Seleccionar Torneo</label>
+                    <select class="form-select" id="selectTorneo">
+                        <option selected>Copa San Lorenzo 2026</option>
+                        <option value="1">Copa San Lorenzo 2025</option>
+                    </select>
+                </div>
+                <div class="col-md-7">
+                    <label class="form-label fw-semibold">Seleccionar Partido Pendiente</label>
+                    <select class="form-select" id="selectPartido">
+                        <option selected>Titanes FC vs Aguilas (24/05/2026 - 3:00 PM)</option>
+                        <option value="1">Real San Lorenzo vs Barrio Unido (24/05/2026 - 4:30 PM)</option>
+                        <option value="2">Halcones vs Deportivo Sur (25/05/2026 - 2:00 PM)</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Panel del Partido Seleccionado -->
+            <div class="row align-items-center text-center mb-4 pt-3">
+                <div class="col-md-3">
+                    <h3 class="fw-bold mb-2" id="nombreLocal">Titanes FC</h3>
+                    <i class="bi bi-shield text-dark fs-1"></i>
+                </div>
+                <div class="col-md-6">
+                    <span class="fs-5 fw-semibold d-block mb-2">Resultado final</span>
+                    <div class="d-flex justify-content-center align-items-center gap-3">
+                        <input type="number" class="form-control text-center fs-2 fw-bold" style="width: 80px;"
+                            value="0" id="golesLocal">
+                        <span class="fs-2 fw-bold">-</span>
+                        <input type="number" class="form-control text-center fs-2 fw-bold" style="width: 80px;"
+                            value="0" id="golesVisitante">
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <i class="bi bi-circle text-dark fs-1"></i>
+                    <h3 class="fw-bold mt-2" id="nombreVisitante">Aguilas</h3>
+                </div>
+            </div>
+
+            <!-- Botón Guardar Resultados -->
+            <div class="d-flex justify-content-end mb-4">
+                <button class="btn btn-secondary px-4 py-2" id="btnGuardarResultados">
+                    Guardar Resultados
+                </button>
+            </div>
+
+            <!-- Registros de Anotaciones / Detalle -->
+            <div class="row mb-4">
+                <div class="col-md-6 mb-3">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h5 class="fw-bold mb-0">Goles Local</h5>
+                        <button class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal"
+                            data-bs-target="#modalGolLocal">+ Agregar Gol</button>
+                    </div>
+                    <ul class="list-group list-group-flush" id="listaGolesLocal">
+                        <li class="list-group-item bg-transparent ps-0">&bull; Carlos Hernandez (12')</li>
+                        <li class="list-group-item bg-transparent ps-0">&bull; Juan Torres (34')</li>
+                    </ul>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h5 class="fw-bold mb-0">Goles Visitante</h5>
+                        <button class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal"
+                            data-bs-target="#modalGolVisitante">+ Agregar Gol</button>
+                    </div>
+                    <ul class="list-group list-group-flush" id="listaGolesVisitante">
+                        <li class="list-group-item bg-transparent ps-0">&bull; Andrés Beltrán (17')</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Observaciones -->
+            <div class="mb-4">
+                <h5 class="fw-bold mb-2">Observaciones</h5>
+                <textarea class="form-control bg-light border-0" id="observacionesPartido" rows="3"
+                    placeholder="Anotaciones de tarjetas, novedades del arbitraje, etc..."></textarea>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
