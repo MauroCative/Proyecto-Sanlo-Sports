@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablas de posiciones</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" href="img/logosanlosports.ico">
+</head>
+
+<body>
+
+    <main>
+
+        <nav class="navbar navbar-expand-md bg-body-tertiary">
+            <div class="container-fluid">
+                <img src="img/logosanlosports.png" class="imagenlogo" alt="Imagen Logo SanLo Sports">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-center" id="navbarNavDropdown">
+                    <ul class="navbar-nav gap-5">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="programacion-publico.html">Programación</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="resultados-publico.html">Resultados</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="tablaposiciones-publico.html">Tablas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="estadisticas-publico.html">Estadisticas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="contacto-publico.html">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+                <button class="btn btn-primary ms-auto" data-bs-toggle="modal" data-bs-target="#modalLogin">
+                    Iniciar sesión
+                </button>
+            </div>
+        </nav>
+
+        <div class="modal fade" id="modalLogin">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Iniciar sesión</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label">Usuario</label>
+                                <input type="text" class="form-control" placeholder="Ingrese usuario">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Contraseña</label>
+                                <input type="password" class="form-control" placeholder="Ingrese contraseña">
+                            </div>
+                            <button class="btn btn-primary w-100">Ingresar</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="container mt-5 text-center">
+            <h1>Tabla de posiciones</h1>
+        </section>
+
+        <div class="container mt-4 mb-5">
+
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <label class="form-label">Torneo</label>
+                    <select class="form-select" id="filtroTorneo">
+                        <option selected>Copa San Lorenzo 2026</option>
+                        <option>Torneo 2</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="table-responsive mt-4 tabla-scroll">
+                <table class="table table-striped table-hover align-middle mb-0 text-center">
+                    <thead class="table-light">
+                        <tr>
+                            <th></th>
+                            <th class="text-start">Equipo</th>
+                            <th>PJ</th>
+                            <th>PG</th>
+                            <th>PE</th>
+                            <th>PP</th>
+                            <th>GF</th>
+                            <th>GC</th>
+                            <th>DG</th>
+                            <th>PTS</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td class="text-start">Titanes FC</td>
+                            <td>5</td>
+                            <td>4</td>
+                            <td>1</td>
+                            <td>0</td>
+                            <td>18</td>
+                            <td>6</td>
+                            <td>12</td>
+                            <td class="fw-bold">12</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td class="text-start">Guerreros del Norte</td>
+                            <td>5</td>
+                            <td>3</td>
+                            <td>1</td>
+                            <td>1</td>
+                            <td>14</td>
+                            <td>8</td>
+                            <td>6</td>
+                            <td class="fw-bold">10</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td class="text-start">Atlético San Lorenzo</td>
+                            <td>5</td>
+                            <td>2</td>
+                            <td>1</td>
+                            <td>2</td>
+                            <td>12</td>
+                            <td>10</td>
+                            <td>2</td>
+                            <td class="fw-bold">9</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td class="text-start">Real Monserrate</td>
+                            <td>5</td>
+                            <td>1</td>
+                            <td>0</td>
+                            <td>4</td>
+                            <td>8</td>
+                            <td>6</td>
+                            <td>2</td>
+                            <td class="fw-bold">8</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td class="text-start">Dragones Rojos</td>
+                            <td>5</td>
+                            <td>0</td>
+                            <td>1</td>
+                            <td>4</td>
+                            <td>7</td>
+                            <td>5</td>
+                            <td>2</td>
+                            <td class="fw-bold">7</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+        <footer class="bg-dark text-white text-center py-3">
+            <p class="mb-0">Vive el fútbol, vive la pasión</p>
+            <p class="mb-0">© 2026 SanLoSports - Centro Deportivo San Lorenzo</p>
+        </footer>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
