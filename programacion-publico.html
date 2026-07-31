@@ -29,7 +29,7 @@
                     <ul class="navbar-nav gap-5">
 
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+                            <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="#">Programación</a>
@@ -120,83 +120,91 @@
             </h1>
 
         </section>
-        <div class="row">
+        <section class="container text-center mt-5">
 
-            <div class="col-md-6">
-                <label class="form-label">Torneo</label>
-                <select class="form-select">
-                    <option selected>Seleccionar torneo</option>
-                    <option>Torneo 1</option>
-                    <option>Torneo 2</option>
-                    <option>Torneo 3</option>
-                </select>
+            <h1>
+                Programación de partidos
+            </h1>
+
+        </section>
+
+        <div class="container mt-4">
+
+            <div class="row g-3">
+
+                <div class="col-md-6">
+                    <label class="form-label">Torneo</label>
+                    <select class="form-select">
+                        <option selected>Seleccionar torneo</option>
+                        <option>Torneo 1</option>
+                        <option>Torneo 2</option>
+                        <option>Torneo 3</option>
+                    </select>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">Fecha</label>
+                    <select class="form-select">
+                        <option selected>Seleccionar fecha</option>
+                        <option>Fecha 1</option>
+                        <option>Fecha 2</option>
+                        <option>Fecha 3</option>
+                    </select>
+                </div>
+
             </div>
 
-            <div class="col-md-6">
-                <label class="form-label">Fecha</label>
-                <select class="form-select">
-                    <option selected>Seleccionar fecha</option>
-                    <option>Fecha 1</option>
-                    <option>Fecha 2</option>
-                    <option>Fecha 3</option>
-                </select>
+            <div class="table-responsive mt-4">
+
+                <table class="table table-striped table-hover align-middle">
+
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Fecha</th>
+                            <th>Hora</th>
+                            <th>Local</th>
+                            <th></th>
+                            <th>Visitante</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>01-01-2027</td>
+                            <td>08:00 AM</td>
+                            <td>Tigres FC</td>
+                            <td>VS</td>
+                            <td>Leones FC</td>
+                        </tr>
+
+                        <tr>
+                            <td>01-01-2027</td>
+                            <td>10:00 AM</td>
+                            <td>Real San Lorenzo</td>
+                            <td>VS</td>
+                            <td>Atlético FC</td>
+                        </tr>
+
+                        <tr>
+                            <td>01-01-2027</td>
+                            <td>12:00 PM</td>
+                            <td>Juventus FC</td>
+                            <td>VS</td>
+                            <td>Deportivo San José</td>
+                        </tr>
+
+                        <tr>
+                            <td>01-01-2027</td>
+                            <td>02:00 PM</td>
+                            <td>Los Guerreros</td>
+                            <td>VS</td>
+                            <td>Deportivo San José</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
             </div>
-
-        </div>
-
-        <div class="table-responsive mt-4">
-
-            <table class="table table-striped table-hover align-middle">
-
-                <thead class="table-dark">
-
-                    <tr>
-                        <th>Fecha</th>
-                        <th>Hora</th>
-                        <th>Local</th>
-                        <th></th>
-                        <th>Visitante</th>
-                    </tr>
-
-                </thead>
-
-                <tbody>
-
-                    <tr>
-                        <td>01-01-2027</td>
-                        <td>08:00 AM</td>
-                        <td>Tigres FC</td>
-                        <td>VS</td>
-                        <td>Leones FC</td>
-                    </tr>
-
-                    <tr>
-                        <td>01-01-2027</td>
-                        <td>10:00 AM</td>
-                        <td>Real San Lorenzo</td>
-                        <td>VS</td>
-                        <td>Atlético FC</td>
-                    </tr>
-
-                    <tr>
-                        <td>01-01-2027</td>
-                        <td>12:00 PM</td>
-                        <td>Juventus FC</td>
-                        <td>VS</td>
-                        <td>América FC</td>
-                    </tr>
-
-                    <tr>
-                        <td>01-01-2027</td>
-                        <td>02:00 PM</td>
-                        <td>Los Guerreros</td>
-                        <td>VS</td>
-                        <td>Deportivo San José</td>
-                    </tr>
-
-                </tbody>
-
-            </table>
 
         </div>
 
